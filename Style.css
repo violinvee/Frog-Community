@@ -1,0 +1,55 @@
+h1{
+    color: pink;
+    background-color: blueviolet;
+}
+body {
+    background-color:beige;
+}
+p {
+    color: lch(67.69% 34.22 313.25);
+}
+.hoho {
+    color: mediumaquamarine;
+}
+.hoho:hover {
+    border: 2px solid rgb(0, 0, 0);
+    transition: 3s;
+}
+
+#info{
+    color: violet;
+
+}
+#table{
+    background-color: mediumaquamarine;
+    border:1px solid black;
+    border-collapse: collapse;
+    width: 50%;
+}
+
+#table th {
+    border:1px solid black;
+    padding: 8px;
+    font-family: 'Courier New', Courier, monospace;
+}
+#table tr {
+
+    padding: 8px;
+    font-family: 'Courier New', Courier, monospace;
+}
+#table td {
+    border:1px solid black;
+    padding: 8px;
+    font-family: 'Courier New', Courier, monospace;
+}
+
+
+.tftable {font-size:12px;color:#000000;width:100%;border-width: 1px;border-color: #d49820;border-collapse: collapse;}
+.tftable th {font-size:12px;background-color:hwb(33 15% 17%);border-width: 1px;padding: 8px;border-style: solid;border-color: #000000;text-align: center;}
+.tftable tr {background-color:#60cfa1;}
+.tftable td {font-size:12px;border-width: 1px;padding: 8px;border-style: solid;border-color: #0b7b56; text-align: center;}
+.tftable tr:hover {background-color:#ffffff;}
+
+#under {
+    color: #60cfa1;
+}
